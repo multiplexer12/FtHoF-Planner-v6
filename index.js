@@ -1837,8 +1837,8 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
     shorthand: 'CS',
     aliases: ['cs', 'storm']
   });
-  allEffects['Cookie Storm Drop'] = EffectEntryFactory.create({
-    name: 'Cookie Storm Drop',
+  allEffects['Drop from Storm'] = EffectEntryFactory.create({
+    name: 'Drop from Storm',
     description: 'Grants 1 to 7 minutes worth of production.',
     icon: 'img/img5.png',
     shorthand: 'CSD',
@@ -1952,7 +1952,7 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
           allEffects.Blab
         );
       if (calls[++n] < 0.25) choices.push(allEffects['Building Special']);
-      if (calls[++n] < 0.15) choices = [allEffects['Cookie Storm Drop']];
+      if (calls[++n] < 0.15) choices = [allEffects['Drop from Storm']];
       if (calls[++n] < 0.0001) choices.push(allEffects['Free Sugar Lump']);
       if (choices.length) { 
         const type = choices[Math.floor(calls[++n] * choices.length)]; 
@@ -2049,10 +2049,10 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
         if (Game.BuildingsOwned >= 10 && Math.random() < 0.25)
           choices.push('building special');
         //if (Math.random()<0.2) choices.push('clot','cursed finger','ruin cookies');
-        if (Math.random() < 0.15) choices = ['cookie storm drop'];
+        if (Math.random() < 0.15) choices = ['Drop from Storm'];
         if (Math.random() < 0.0001) choices.push('free sugar lump');
         newShimmer.force = choose(choices);
-        if (newShimmer.force == 'cookie storm drop') {
+        if (newShimmer.force == 'Drop from Storm') {
           newShimmer.sizeMult = Math.random() * 0.75 + 0.25;
         }
         Game.Popup(
