@@ -34,7 +34,7 @@
       : a + '\0'
     );
   }
-
+//
   function m(a, b) {
     for (var d, c = a + '', e = 0; c.length > e; )
       b[j & e] = j & ((d ^= 19 * b[j & e]) + c.charCodeAt(e++));
